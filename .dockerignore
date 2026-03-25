@@ -1,0 +1,26 @@
+# Secrets — never bake into image
+.env
+credentials.json
+token.json
+
+# Auto-generated files (created at runtime)
+.tmp/
+brand/brand_config.json
+competitor_analysis_report.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Git
+.git/
+.gitignore
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
